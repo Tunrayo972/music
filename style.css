@@ -1,0 +1,107 @@
+  * { 
+    box-sizing: border-box;
+    margin: 0; 
+    padding: 0;
+ }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    background: #f3f4f6;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card {
+    width: 380px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(15,23,42,0.08);
+    text-align: center;
+    /* allow the circles to overflow the card edges if needed */
+    overflow: visible;
+  }
+
+  /* image stage */
+  .images {
+    position: relative;   /* very important for absolute children */
+    height: 200px;
+    margin-bottom: 18px;
+  }
+
+  .circle {
+    position: absolute;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(2,6,23,0.15);
+    border: 6px solid #fff; /* white ring like in screenshot */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eee;
+  }
+
+  .circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* left small */
+  .left {
+    width: 110px;
+    height: 110px;
+    top: 50px;
+    left: calc(50% - 170px);
+    z-index: 1;
+    transform: rotate(-2deg);
+  }
+
+  /* center big (in front) */
+  .big {
+    width: 160px;
+    height: 160px;
+    top: 10px;
+    left: calc(50% - 80px); /* centers the 160px circle */
+    z-index: 3;
+  }
+
+  /* right medium */
+  .right {
+    width: 120px;
+    height: 120px;
+    top: 70px;
+    left: calc(50% + 60px);
+    z-index: 2;
+    transform: rotate(4deg);
+  }
+
+  .logo {
+    font-size: 20px;
+    color: #8b8b8b;
+    margin-top: 6px;
+  }
+
+  .title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 10px 0 18px;
+    color: #111827;
+  }
+  .title span { color: #7b2ce7; } /* purple highlight */
+
+  .btn {
+    display: inline-block;
+    background: #8b2ce7;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 28px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(123,44,231,0.18);
+  }
+  .btn:active { transform: translateY(1px); }
