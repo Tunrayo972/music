@@ -95,7 +95,7 @@
 
   .btn {
     display: inline-block;
-    background: #8b2ce7;
+    background: black;
     color: white;
     border: none;
     padding: 12px 28px;
@@ -104,4 +104,3 @@
     cursor: pointer;
     box-shadow: 0 6px 16px rgba(123,44,231,0.18);
   }
-  .btn:active { transform: translateY(1px); }
